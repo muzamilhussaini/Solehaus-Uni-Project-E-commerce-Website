@@ -25,8 +25,9 @@ The project also includes a separate admin panel designed to manage the store's 
 
 # 🖥️ Website Preview
 
-## Hero Section
-![alt text](image.png)
+## HomePage
+
+![alt text](./screenshots/SoleHaus-—-Premium-Footwear-Delivered--12-08-2026_03_16_PM.png)
 
 ## ✨ Features
 
@@ -72,32 +73,32 @@ The project also includes a separate admin panel designed to manage the store's 
 
 ## 📸 Screenshots
 
-### 1. Homepage
+### 1. Hero Section
 
 
-![alt text](image-1.png)
+![alt text](./screenshots/image-1.png)
 
 ### 2. Product Collection
 
 
-![alt text](image-2.png)
+![alt text](./screenshots/image-2.png)
 
 ### 3. Shopping Cart & Checkout
 
 
-![alt text](image-3.png)
+![alt text](./screenshots/image-3.png)
 
-![alt text](image-5.png)
+![alt text](./screenshots/image-5.png)
 
 ### 4. Customer Login & Registration
 
-![alt text](image-6.png)
-![alt text](image-7.png)
+![alt text](./screenshots/image-6.png)
+![alt text](./screenshots/image-7.png)
 
 ### 5. Admin Panel
 
 <!-- Add admin dashboard screenshot here -->
-![alt text](image-8.png)
+![alt text](./screenshots/image-8.png)
 
 ## 📂 Project Structure
 
