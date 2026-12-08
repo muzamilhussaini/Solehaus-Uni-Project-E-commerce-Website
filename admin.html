@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoleHaus Admin — Console</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23171410'/%3E%3Ctext x='48' y='69' font-family='Verdana,Arial' font-size='56' font-weight='bold' fill='%23f4efe6' text-anchor='middle'%3Es%3C/text%3E%3Ccircle cx='76' cy='71' r='6' fill='%23e2562b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-5M12.5 16V7M17 16v-3"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.3v9.4L12 21l-8-4.3V7.3L12 3Z"/><path d="m4 7.3 8 4.3 8-4.3"/><path d="M12 11.6V21"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M6.2 7.4h11.6l-1.1 11.2a2.2 2.2 0 0 1-2.2 2H9.5a2.2 2.2 0 0 1-2.2-2L6.2 7.4Z"/><path d="M9.2 7.4V6a2.8 2.8 0 0 1 5.6 0v1.4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19.5c.5-3.2 2.8-5 5.5-5s5 1.8 5.5 5"/><path d="M15.5 5.6a3.2 3.2 0 0 1 0 5.8"/><path d="M17.6 14.9c1.8.5 3 2 3.4 4.6"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M20 5.5H4v11h5l3 3 3-3h5v-11Z"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M10 8l-4 4 4 4"/><path d="M6 12h10"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3Z"/><path d="m14 7 3 3"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15"/><path d="M9.5 7V5.2a1.7 1.7 0 0 1 1.7-1.7h1.6a1.7 1.7 0 0 1 1.7 1.7V7"/><path d="M6.5 7l.9 12a1.8 1.8 0 0 0 1.8 1.7h5.6a1.8 1.8 0 0 0 1.8-1.7l.9-12"/><path d="M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4.2 4.2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.8 12S6 5.8 12 5.8 21.2 12 21.2 12 18 18.2 12 18.2 2.8 12 2.8 12Z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.4 4.4L19 7.5"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+  </svg>
+
+  <!-- LOGIN -->
+  <div class="admin-login" id="adminLogin">
+    <div class="login-form-side">
+      <div class="login-form-inner">
+        <a class="brand" href="index.html">solehaus<span>.</span></a>
+        <p class="login-eyebrow">Admin console</p>
+        <h1>Welcome back,<br><em>Muzamil.</em></h1>
+        <p class="login-sub">Sign in to manage products, orders, customers and messages.</p>
+        <form id="adminLoginForm">
+          <label class="field"><span>Username</span><input type="text" name="username" autocomplete="username" required placeholder="Enter username"></label>
+          <label class="field"><span>Password</span><input type="password" name="password" autocomplete="current-password" required placeholder="Enter password"></label>
+          <p class="form-error" id="adminLoginError" role="alert"></p>
+          <button class="admin-btn primary block" type="submit">
+            <svg class="icon"><use href="#i-lock"></use></svg> Sign in to console
+          </button>
+        </form>
+        <p class="login-note"><svg class="icon"><use href="#i-lock"></use></svg>Authorized staff only. Admin access is separate from customer accounts.</p>
+        <a class="login-back" href="index.html"><svg class="icon"><use href="#i-arrow-left"></use></svg>Back to store</a>
+      </div>
+    </div>
+    <div class="login-art">
+      <img src="assets/images/hero-sneaker.png" alt="">
+      <span class="login-art-veil"></span>
+      <div class="login-art-copy">
+        <p>Operations · SoleHaus</p>
+        <h2>RUN THE<br><em>STORE.</em></h2>
+        <div class="login-art-stats">
+          <div><strong>8</strong><span>Products</span></div>
+          <div><strong>2</strong><span>Payment modes</span></div>
+          <div><strong>24/7</strong><span>Storefront</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- APP -->
+  <div class="admin-app" id="adminApp" hidden>
+    <div class="sidebar-scrim" id="sidebarScrim" hidden></div>
+    <aside class="admin-sidebar" id="adminSidebar">
+      <div class="sidebar-brand">
+        <a class="brand" href="index.html">solehaus<span>.</span></a>
+        <span class="sidebar-tag">Admin</span>
+      </div>
+      <nav class="admin-nav" aria-label="Admin sections">
+        <button type="button" class="admin-nav-item is-active" data-view="dashboard">
+          <svg class="icon"><use href="#i-chart"></use></svg>Dashboard
+        </button>
+        <button type="button" class="admin-nav-item" data-view="products">
+          <svg class="icon"><use href="#i-box"></use></svg>Products
+        </button>
+        <button type="button" class="admin-nav-item" data-view="orders">
+          <svg class="icon"><use href="#i-cart"></use></svg>Orders
+          <span class="nav-count" id="ordersNavCount" hidden></span>
+        </button>
+        <button type="button" class="admin-nav-item" data-view="customers">
+          <svg class="icon"><use href="#i-users"></use></svg>Customers
+        </button>
+        <button type="button" class="admin-nav-item" data-view="messages">
+          <svg class="icon"><use href="#i-message"></use></svg>Messages
+          <span class="nav-count" id="messagesNavCount" hidden></span>
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <span class="admin-avatar">M</span>
+          <div><strong>Muzamil</strong><span>Store owner</span></div>
+        </div>
+        <button type="button" class="admin-nav-item is-logout" id="adminLogout">
+          <svg class="icon"><use href="#i-logout"></use></svg>Sign out
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" class="admin-menu-btn" id="adminMenuBtn" aria-label="Toggle menu">
+          <svg class="icon"><use href="#i-menu"></use></svg>
+        </button>
+        <div class="admin-heading">
+          <p id="viewEyebrow">Overview</p>
+          <h1 id="viewTitle">Dashboard</h1>
+        </div>
+        <div class="topbar-actions">
+          <a class="store-link" href="index.html" target="_blank" rel="noopener">
+            View store <svg class="icon"><use href="#i-arrow-up-right"></use></svg>
+          </a>
+          <span class="admin-avatar topbar-avatar">M</span>
+        </div>
+      </header>
+      <main class="admin-content" id="adminContent"></main>
+    </div>
+  </div>
+
+  <!-- MODAL -->
+  <div class="admin-modal" id="adminModal" hidden>
+    <div class="admin-modal-backdrop" data-close-modal></div>
+    <div class="admin-modal-panel" id="adminModalPanel" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <div id="adminToasts" aria-live="polite"></div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

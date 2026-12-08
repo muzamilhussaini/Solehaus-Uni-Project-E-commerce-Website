@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoleHaus — Premium Footwear, Delivered.</title>
+  <meta name="description"
+    content="Hand-finished sneakers, runners and classics. Free delivery across Pakistan. Pay cash on delivery or by bank transfer.">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23171410'/%3E%3Ctext x='48' y='69' font-family='Verdana,Arial' font-size='56' font-weight='bold' fill='%23f4efe6' text-anchor='middle'%3Es%3C/text%3E%3Ccircle cx='76' cy='71' r='6' fill='%23e2562b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-cart" viewBox="0 0 24 24">
+      <path d="M6.2 7.4h11.6l-1.1 11.2a2.2 2.2 0 0 1-2.2 2H9.5a2.2 2.2 0 0 1-2.2-2L6.2 7.4Z" />
+      <path d="M9.2 7.4V6a2.8 2.8 0 0 1 5.6 0v1.4" />
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="3.4" />
+      <path d="M5.2 20c.6-3.6 3.2-5.6 6.8-5.6s6.2 2 6.8 5.6" />
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="6.2" />
+      <path d="m15.6 15.6 4.2 4.2" />
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16" />
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18" />
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M4 12h15" />
+      <path d="m13 6 6 6-6 6" />
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7" />
+      <path d="M9 7h8v8" />
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9L12 3.5Z" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12.5 4.4 4.4L19 7.5" />
+    </symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24">
+      <path d="M3 7h10v9H3z" />
+      <path d="M13 10h4.2L21 13.4V16h-8" />
+      <circle cx="7.2" cy="17.8" r="1.7" />
+      <circle cx="16.8" cy="17.8" r="1.7" />
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 3.4 19 6v5.2c0 4.3-2.9 7.9-7 9.2-4.1-1.3-7-4.9-7-9.2V6l7-2.6Z" />
+      <path d="m9 11.8 2 2 4-4" />
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M4 10a8 8 0 0 1 13.6-4.6L20 8" />
+      <path d="M20 3.6V8h-4.4" />
+      <path d="M20 14a8 8 0 0 1-13.6 4.6L4 16" />
+      <path d="M4 20.4V16h4.4" />
+    </symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24">
+      <path d="M3.5 9.5 12 4l8.5 5.5" />
+      <path d="M5.5 10v7M10 10v7M14 10v7M18.5 10v7" />
+      <path d="M3.5 20h17" />
+    </symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24">
+      <rect x="3" y="6.5" width="18" height="11" rx="2.4" />
+      <circle cx="12" cy="12" r="2.6" />
+      <path d="M6.5 9.5h.01M17.5 14.5h.01" />
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14" />
+    </symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24">
+      <path d="M5 12h14" />
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24">
+      <path d="M4.5 7h15" />
+      <path d="M9.5 7V5.2a1.7 1.7 0 0 1 1.7-1.7h1.6a1.7 1.7 0 0 1 1.7 1.7V7" />
+      <path d="M6.5 7l.9 12a1.8 1.8 0 0 0 1.8 1.7h5.6a1.8 1.8 0 0 0 1.8-1.7l.9-12" />
+      <path d="M10 11v6M14 11v6" />
+    </symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24">
+      <path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3Z" />
+      <path d="m14 7 3 3" />
+    </symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24">
+      <path d="M2.8 12S6 5.8 12 5.8 21.2 12 21.2 12 18 18.2 12 18.2 2.8 12 2.8 12Z" />
+      <circle cx="12" cy="12" r="2.8" />
+    </symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24">
+      <path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4" />
+      <path d="M10 8l-4 4 4 4" />
+      <path d="M6 12h10" />
+    </symbol>
+    <symbol id="i-box" viewBox="0 0 24 24">
+      <path d="m12 3 8 4.3v9.4L12 21l-8-4.3V7.3L12 3Z" />
+      <path d="m4 7.3 8 4.3 8-4.3" />
+      <path d="M12 11.6V21" />
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24">
+      <path d="M4 20V4" />
+      <path d="M4 20h16" />
+      <path d="M8 16v-5M12.5 16V7M17 16v-3" />
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="9" cy="8.5" r="3.2" />
+      <path d="M3.5 19.5c.5-3.2 2.8-5 5.5-5s5 1.8 5.5 5" />
+      <path d="M15.5 5.6a3.2 3.2 0 0 1 0 5.8" />
+      <path d="M17.6 14.9c1.8.5 3 2 3.4 4.6" />
+    </symbol>
+    <symbol id="i-message" viewBox="0 0 24 24">
+      <path d="M20 5.5H4v11h5l3 3 3-3h5v-11Z" />
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="9.5" rx="2" />
+      <path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" />
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="announce">
+      <div class="container announce-inner">
+        <p>Cash on delivery &amp; bank transfer <span class="announce-sep">·</span> Free shipping over Rs 15,000</p>
+        <a class="announce-phone" href="tel:+923001234567">+92 300 1234567</a>
+      </div>
+    </div>
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="SoleHaus home">solehaus<span>.</span></a>
+      <nav class="nav" id="siteNav" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#story">Our story</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn hide-mobile" type="button" data-action="search-jump" aria-label="Search shoes">
+          <svg class="icon">
+            <use href="#i-search"></use>
+          </svg>
+        </button>
+        <button class="header-account" type="button" data-action="account" aria-label="Your account">
+          <span class="avatar" id="accountAvatar"><svg class="icon">
+              <use href="#i-user"></use>
+            </svg></span>
+          <span class="account-label" id="accountLabel">Sign in</span>
+        </button>
+        <button class="icon-btn cart-btn" type="button" data-action="open-cart" aria-label="Open shopping bag">
+          <svg class="icon">
+            <use href="#i-cart"></use>
+          </svg>
+          <span class="cart-badge" id="cartBadge" hidden>0</span>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-action="nav-toggle" aria-label="Open menu"
+          aria-expanded="false">
+          <svg class="icon">
+            <use href="#i-menu"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> AW '26 drop — 8 new silhouettes</p>
+          <h1 class="hero-title">Every step,<br><em>a statement.</em></h1>
+          <p class="hero-sub">Hand-finished sneakers, runners and classics engineered for the city. Free delivery across
+            Pakistan — pay cash on delivery or by bank transfer.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#shop">Shop the drop
+              <svg class="icon">
+                <use href="#i-arrow-right"></use>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="#story">Our story</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>12k+</strong><span>Pairs shipped</span></div>
+            <div><strong>4.9/5</strong><span>Average rating</span></div>
+            <div><strong>30-day</strong><span>Easy returns</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-orb" aria-hidden="true"></div>
+          <figure class="hero-frame">
+            <img src="assets/images/hero-sneaker.png"
+              alt="Cream and orange premium sneaker floating in warm studio light" width="1024" height="1024">
+            <figcaption class="hero-tag">New drop</figcaption>
+          </figure>
+          <button class="hero-product-card" type="button" data-action="open-featured">
+            <img src="assets/images/shoe-aurora.png" alt="Aurora Runner 2">
+            <span class="hero-card-text">
+              <small>Best seller</small>
+              <strong>Aurora Runner 2</strong>
+              <em>Rs 21,900</em>
+            </span>
+            <span class="hero-card-arrow"><svg class="icon">
+                <use href="#i-arrow-up-right"></use>
+              </svg></span>
+          </button>
+          <span class="hero-pill">Cash on delivery</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Free delivery over Rs 15,000</span><i>✦</i>
+          <span>Cash on delivery nationwide</span><i>✦</i>
+          <span>Bank transfer accepted</span><i>✦</i>
+          <span>30-day easy returns</span><i>✦</i>
+          <span>Authentic guarantee</span><i>✦</i>
+        </div>
+        <div class="ticker-group">
+          <span>Free delivery over Rs 15,000</span><i>✦</i>
+          <span>Cash on delivery nationwide</span><i>✦</i>
+          <span>Bank transfer accepted</span><i>✦</i>
+          <span>30-day easy returns</span><i>✦</i>
+          <span>Authentic guarantee</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <section class="values" aria-label="Why shop with SoleHaus">
+      <div class="container values-grid">
+        <div class="value reveal">
+          <span class="icon-wrap"><svg class="icon">
+              <use href="#i-cash"></use>
+            </svg></span>
+          <div>
+            <h3>Cash on delivery</h3>
+            <p>Pay at your doorstep, anywhere in Pakistan.</p>
+          </div>
+        </div>
+        <div class="value reveal">
+          <span class="icon-wrap"><svg class="icon">
+              <use href="#i-truck"></use>
+            </svg></span>
+          <div>
+            <h3>Free shipping</h3>
+            <p>On every order above Rs 15,000. Else Rs 300 flat.</p>
+          </div>
+        </div>
+        <div class="value reveal">
+          <span class="icon-wrap"><svg class="icon">
+              <use href="#i-refresh"></use>
+            </svg></span>
+          <div>
+            <h3>30-day returns</h3>
+            <p>Wrong size? Send it back, no questions asked.</p>
+          </div>
+        </div>
+        <div class="value reveal">
+          <span class="icon-wrap"><svg class="icon">
+              <use href="#i-shield"></use>
+            </svg></span>
+          <div>
+            <h3>Authentic, always</h3>
+            <p>Every pair inspected by hand before dispatch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The collection</p>
+            <h2>Find your pair.</h2>
+          </div>
+          <p class="section-note">Eight silhouettes, from court icons to boardroom classics. Built to be worn hard,
+            priced to make sense.</p>
+        </div>
+
+        <div class="shop-toolbar">
+          <div class="chips" id="categoryChips" role="tablist" aria-label="Filter by category"></div>
+          <div class="shop-tools">
+            <label class="search-field">
+              <svg class="icon">
+                <use href="#i-search"></use>
+              </svg>
+              <input type="search" id="shopSearch" placeholder="Search shoes…" aria-label="Search shoes">
+            </label>
+            <select id="shopSort" class="select" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="rating">Top rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="shop-empty" id="shopEmpty" hidden>
+          <svg class="icon">
+            <use href="#i-search"></use>
+          </svg>
+          <h3>No shoes match that search.</h3>
+          <p>Try a different name, brand or category.</p>
+          <button class="btn btn-dark btn-sm" type="button" data-action="reset-filters">Clear filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <img class="story-img-a" src="assets/images/shoe-chelsea.png"
+            alt="Tan suede Chelsea boot on a soft beige backdrop">
+          <img class="story-img-b" src="assets/images/shoe-velocity.png" alt="Black and volt running shoe">
+          <span class="story-stamp">Est. 2019<br>Lahore</span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">The SoleHaus standard</p>
+          <h2>Obsessive craft.<br>Everyday comfort.</h2>
+          <p class="story-lead">We started in a small Gulberg studio with one rule: no shoe leaves the door unless we'd
+            walk a full day in it ourselves. Seven years later, that rule hasn't changed.</p>
+          <ul class="story-list">
+            <li><span>01</span>
+              <div><strong>Materials with a pedigree</strong>
+                <p>Full-grain leather, recycled knits and suede sourced from vetted tanneries.</p>
+              </div>
+            </li>
+            <li><span>02</span>
+              <div><strong>Fits you can trust</strong>
+                <p>Every last is tested on real feet across three cities before it ships.</p>
+              </div>
+            </li>
+            <li><span>03</span>
+              <div><strong>Prices without theatre</strong>
+                <p>Direct-to-door pricing. No boutique markups, no seasonal games.</p>
+              </div>
+            </li>
+          </ul>
+          <a class="btn btn-dark" href="#shop">Browse the collection
+            <svg class="icon">
+              <use href="#i-arrow-right"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Word on the street</p>
+            <h2>Loved by 12,000+ walkers.</h2>
+          </div>
+          <p class="section-note">Real feedback from customers across Pakistan — verified orders only.</p>
+        </div>
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p>“The Aurora 2s are the comfiest sneakers I've owned. I wore them straight out of the box for a
+              twelve-hour day and my feet were fine.”</p>
+            <div class="review-author"><strong>Ayesha K.</strong><span>Lahore · Verified buyer</span></div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p>“Ordered on a Tuesday, paid cash on delivery on Thursday. Zero hassle, and the packaging is genuinely
+              beautiful.”</p>
+            <div class="review-author"><strong>Hamza R.</strong><span>Karachi · Verified buyer</span></div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p>“Bank transfer took two minutes and support confirmed it the same morning. The Oxford No.7s are next
+              level.”</p>
+            <div class="review-author"><strong>Bilal M.</strong><span>Islamabad · Verified buyer</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-card reveal">
+          <div>
+            <p class="eyebrow">The list</p>
+            <h2>First access to every drop.</h2>
+            <p>One email a month. New silhouettes, restocks and members-only prices. No noise.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <label class="field">
+              <span>Email address</span>
+              <input type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+            </label>
+            <button class="btn btn-dark" type="submit">Join the list
+              <svg class="icon">
+                <use href="#i-arrow-right"></use>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Support</p>
+          <h2>Talk to a human.</h2>
+          <p class="section-note">Questions about sizing, an order or a bank transfer? A real person answers — usually
+            within a couple of hours.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:hello@solehaus.pk">hello@solehaus.pk</a></li>
+            <li><span>Phone / WhatsApp</span><a href="tel:+923001234567">+92 300 1234567</a></li>
+            <li><span>Studio</span>
+              <p>14-C Gulberg III, Lahore</p>
+            </li>
+            <li><span>Hours</span>
+              <p>Mon–Sat, 10:00–19:00 PKT</p>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="field-row">
+            <label class="field"><span>Name</span><input type="text" name="name" required placeholder="Your name"
+                autocomplete="name"></label>
+            <label class="field"><span>Email</span><input type="email" name="email" required
+                placeholder="you@example.com" autocomplete="email"></label>
+          </div>
+          <label class="field"><span>Subject</span><input type="text" name="subject"
+              placeholder="How can we help?"></label>
+          <label class="field"><span>Message</span><textarea name="message" rows="5" required
+              placeholder="Tell us what's up…"></textarea></label>
+          <button class="btn btn-dark" type="submit">Send message
+            <svg class="icon">
+              <use href="#i-arrow-right"></use>
+            </svg>
+          </button>
+          <p class="form-note">We reply within one business day.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home">solehaus<span>.</span></a>
+        <p>Premium footwear for the everyday walk. Designed in Lahore, delivered nationwide.</p>
+        <div class="footer-pay"><span>Cash on delivery</span><span>Bank transfer</span></div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop">All shoes</a></li>
+          <li><a href="#shop">Sneakers</a></li>
+          <li><a href="#shop">Running</a></li>
+          <li><a href="#shop">Formal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="admin.html">Admin console</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#contact">Shipping &amp; delivery</a></li>
+          <li><a href="#contact">Returns</a></li>
+          <li><a href="#contact">Size guide</a></li>
+          <li><button type="button" class="link-btn" data-action="account">Track my order</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 SoleHaus. All rights reserved.</p>
+      <p>Made for the everyday walker.</p>
+    </div>
+  </footer>
+
+  <!-- cart drawer -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Your bag <span id="cartCountLabel"></span></h3>
+      <button class="icon-btn" type="button" data-action="close-cart" aria-label="Close bag">
+        <svg class="icon">
+          <use href="#i-close"></use>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <div class="cart-foot" id="cartFoot"></div>
+  </aside>
+
+  <!-- product modal -->
+  <div class="modal" id="productModal" hidden>
+    <div class="modal-backdrop" data-action="close-modal"></div>
+    <div class="modal-panel product-panel" role="dialog" aria-modal="true" aria-label="Product details">
+      <button class="modal-close" type="button" data-action="close-modal" aria-label="Close">
+        <svg class="icon">
+          <use href="#i-close"></use>
+        </svg>
+      </button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- auth modal -->
+  <div class="modal" id="authModal" hidden>
+    <div class="modal-backdrop" data-action="close-modal"></div>
+    <div class="modal-panel auth-panel" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="modal-close" type="button" data-action="close-modal" aria-label="Close">
+        <svg class="icon">
+          <use href="#i-close"></use>
+        </svg>
+      </button>
+      <p class="auth-brand">solehaus<span>.</span></p>
+      <div class="auth-tabs" role="tablist">
+        <button class="auth-tab is-active" type="button" data-action="auth-tab" data-mode="login" role="tab">Sign
+          in</button>
+        <button class="auth-tab" type="button" data-action="auth-tab" data-mode="signup" role="tab">Create
+          account</button>
+      </div>
+      <h2 class="auth-title" id="authTitle">Welcome back.</h2>
+      <p class="auth-sub" id="authSub">Sign in to track orders, keep your bag and check out faster.</p>
+
+      <form class="auth-form" id="loginForm">
+        <label class="field"><span>Email</span><input type="email" name="email" required placeholder="you@example.com"
+            autocomplete="email"></label>
+        <label class="field"><span>Password</span><input type="password" name="password" required placeholder="••••••••"
+            autocomplete="current-password"></label>
+        <p class="form-error" id="loginError" role="alert"></p>
+        <button class="btn btn-dark btn-block" type="submit">Sign in
+          <svg class="icon">
+            <use href="#i-arrow-right"></use>
+          </svg>
+        </button>
+      </form>
+
+      <form class="auth-form" id="signupForm" hidden>
+        <label class="field"><span>Full name</span><input type="text" name="name" required placeholder="Your name"
+            autocomplete="name"></label>
+        <label class="field"><span>Email</span><input type="email" name="email" required placeholder="you@example.com"
+            autocomplete="email"></label>
+        <div class="field-row">
+          <label class="field"><span>Password</span><input type="password" name="password" required minlength="6"
+              placeholder="Min. 6 characters" autocomplete="new-password"></label>
+          <label class="field"><span>Confirm</span><input type="password" name="confirm" required minlength="6"
+              placeholder="Repeat password" autocomplete="new-password"></label>
+        </div>
+        <p class="form-error" id="signupError" role="alert"></p>
+        <button class="btn btn-dark btn-block" type="submit">Create account
+          <svg class="icon">
+            <use href="#i-arrow-right"></use>
+          </svg>
+        </button>
+        <p class="auth-fine">By creating an account you agree to our terms and privacy policy.</p>
+      </form>
+
+      <p class="auth-switch" id="authSwitch">New to SoleHaus? <button type="button" data-action="auth-tab"
+          data-mode="signup">Create an account</button></p>
+    </div>
+  </div>
+
+  <!-- checkout modal -->
+  <div class="modal" id="checkoutModal" hidden>
+    <div class="modal-backdrop" data-action="close-modal"></div>
+    <div class="modal-panel checkout-panel" role="dialog" aria-modal="true" aria-label="Checkout">
+      <button class="modal-close" type="button" data-action="close-modal" aria-label="Close">
+        <svg class="icon">
+          <use href="#i-close"></use>
+        </svg>
+      </button>
+      <div id="checkoutBody"></div>
+    </div>
+  </div>
+
+  <!-- account modal -->
+  <div class="modal" id="accountModal" hidden>
+    <div class="modal-backdrop" data-action="close-modal"></div>
+    <div class="modal-panel account-panel" role="dialog" aria-modal="true" aria-label="Your account">
+      <button class="modal-close" type="button" data-action="close-modal" aria-label="Close">
+        <svg class="icon">
+          <use href="#i-close"></use>
+        </svg>
+      </button>
+      <div id="accountBody"></div>
+    </div>
+  </div>
+
+  <div id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript>
+    <p style="padding:20px;text-align:center">SoleHaus needs JavaScript enabled to run the shop.</p>
+  </noscript>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>
